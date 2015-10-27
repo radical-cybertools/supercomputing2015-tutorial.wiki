@@ -1,9 +1,9 @@
 # Documentation
 
-*[JupyterHub](http://sc15.radical-cybertools.org)
-*[Hadoop](http://hadoop.apache.org)
-*[Spark](http://spark.apache.org)
-*[RADICAL-Pilot](http://radicalpilot.readthedocs.org)
+* [JupyterHub](http://sc15.radical-cybertools.org)
+* [Hadoop](http://hadoop.apache.org)
+* [Spark](http://spark.apache.org)
+* [RADICAL-Pilot](http://radicalpilot.readthedocs.org)
 
 
 # Initial Setup
