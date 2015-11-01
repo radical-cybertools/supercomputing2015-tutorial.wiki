@@ -8,14 +8,18 @@
 
 # Infrastructure
 
-* Edge Node: `$ssh <user>@sc15.radical-cybertools.org`
+* Edge Node: `ssh <user>@sc15.radical-cybertools.org`
 * Juyperhub: <http://sc15.radical-cybertools.org>
 * Ambari: <http://ambari.radical-cybertools.org:8080>
 * YARN: <http://yarn.radical-cybertools.org:8088>
 
 # Initial Setup
 
-1. Setup keyless login on radical-1 and to Stampede:
+1. Log into edge node with tutorial user:
+
+        ssh <user>@sc15.radical-cybertools.org
+
+2. Setup keyless login on radical-1 and to Stampede:
 
         ssh-keygen -t rsa
         cd .ssh
@@ -23,6 +27,19 @@
         chmod 700 ~/.ssh
         chmod 600 ~/.ssh/authorized_keys
 
-2. Create `~/notebooks` directory in home folder:
+3. Create `~/notebooks` directory in home folder:
 
         mkdir ~/notebooks/
+
+4. Checkout tutorial source code:
+
+        cd ~/notebooks/
+        git clone https://github.com/radical-cybertools/supercomputing2015-tutorial.git
+
+# Exercises
+
+
+
+
+
+
