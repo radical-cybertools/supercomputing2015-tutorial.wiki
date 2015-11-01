@@ -1,10 +1,15 @@
 # Documentation
 
-* [JupyterHub](http://sc15.radical-cybertools.org)
+* [RADICAL-Pilot](http://radicalpilot.readthedocs.org)
 * [Hadoop](http://hadoop.apache.org)
 * [Spark](http://spark.apache.org)
-* [RADICAL-Pilot](http://radicalpilot.readthedocs.org)
 
+# Infrastructure
+
+* Edge Node: ssh <user>@sc15.radical-cybertools.org
+* Juyperhub: <http://sc15.radical-cybertools.org>
+* Ambari: <http://ambari.radical-cybertools.org:8080>
+* YARN: <http://yarn.radical-cybertools.org:8088>
 
 # Initial Setup
 
