@@ -40,7 +40,7 @@
 
 # Exercises
 
-
+<http://sc15.radical-cybertools.org>
 
 
 
