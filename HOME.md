@@ -1,5 +1,7 @@
 # Supercomputing Tutorial Wiki
 
+* [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2cUxEbXMxZjZ0eWM/view?usp=sharing)
+
 # Links to Tool Documentations
 
 * [RADICAL-Pilot](http://radicalpilot.readthedocs.org)
