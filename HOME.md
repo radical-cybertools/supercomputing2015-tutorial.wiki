@@ -43,7 +43,7 @@
         cd ~/notebooks/
         git clone https://github.com/radical-cybertools/supercomputing2015-tutorial.git
 
-5. Modify `env.py` to point to correct settings (If you use the SC15 cloud setup not modification need to be done):
+5. Modify `env.py` to point to correct settings (If you use the SC15 cloud setup no modification need be done):
 
         cd ~/notebooks/supercomputing-tutorial
         cp env.py.template env.py
