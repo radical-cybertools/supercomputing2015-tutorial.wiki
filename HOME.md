@@ -48,6 +48,10 @@
         cd ~/notebooks/supercomputing-tutorial
         cp env.py.template env.py
 
+6. If you prefer the Unix Shell, you need to activate Python Anaconda to use the examples:
+
+        source /opt/anaconda/bin/activate root
+
 # Exercises
 
 Please walk through the Examples located in our Jupyter notebooks:
