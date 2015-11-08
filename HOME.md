@@ -44,7 +44,7 @@
 
 # Exercises
 
-<http://sc15.radical-cybertools.org>
+<http://sc15-aws.radical-cybertools.org>
 
 
 
