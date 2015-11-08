@@ -26,6 +26,7 @@
         ssh localhost /bin/date
 
 If you need to create a keyless login:
+
         ssh-keygen -t rsa
         cd .ssh
         cat id_rsa.pub >> authorized_keys
