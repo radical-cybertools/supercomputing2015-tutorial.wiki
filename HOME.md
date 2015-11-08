@@ -21,8 +21,11 @@
 
         ssh <user>@sc15.radical-cybertools.org
 
-2. Setup keyless login on radical-1 and to Stampede:
+2. Test keyless login on Tutorial Edge Node:
 
+        ssh localhost /bin/date
+
+If you need to create a keyless login:
         ssh-keygen -t rsa
         cd .ssh
         cat id_rsa.pub >> authorized_keys
