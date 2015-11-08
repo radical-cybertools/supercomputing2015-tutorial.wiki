@@ -45,7 +45,7 @@
 
 5. Modify `env.py` to point to correct settings (If you use the SC15 cloud setup no modification need be done):
 
-        cd ~/notebooks/supercomputing-tutorial
+        cd ~/notebooks/supercomputing2015-tutorial/
         cp env.py.template env.py
 
 6. If you prefer the Unix Shell, you need to activate Python Anaconda to use the examples:
