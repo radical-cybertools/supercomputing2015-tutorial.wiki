@@ -25,7 +25,7 @@
 
         ssh localhost /bin/date
 
-If you need to create a keyless login:
+    If you need to create a keyless login:
 
         ssh-keygen -t rsa
         cd .ssh
