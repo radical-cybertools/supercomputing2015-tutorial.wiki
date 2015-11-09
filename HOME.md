@@ -20,7 +20,7 @@
 
 1. Log into edge node with tutorial user:
 
-        ssh <user>@sc15.radical-cybertools.org
+        ssh <user>@sc15-aws.radical-cybertools.org
 
 2. Test keyless login on Tutorial Edge Node:
 
