@@ -11,7 +11,7 @@
 # Infrastructure
 
 * Edge Node: `ssh <user>@sc15-aws.radical-cybertools.org`
-* Juyperhub: <http://sc15-aws.radical-cybertools.org>
+* Juypterhub: <http://sc15-aws.radical-cybertools.org>
 * Ambari: <http://ambari-aws.radical-cybertools.org:8080>
 * YARN: <http://yarn-aws.radical-cybertools.org:8088>
 * HDFS: <http://hdfs-aws.radical-cybertools.org:50070>
