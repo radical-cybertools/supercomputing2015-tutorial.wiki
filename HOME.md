@@ -51,4 +51,4 @@ Please walk through the Examples located in our Jupyter notebooks:
 <http://sc15-aws.radical-cybertools.org>
 
 
-
+![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/login.png)
