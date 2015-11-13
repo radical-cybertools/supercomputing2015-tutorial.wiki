@@ -1,12 +1,8 @@
 This page is intended for Tutorial participants who would like to setup an own environment with Radical-Pilot, SAGA-Hadoop and the Hadoop/Spark tools.
 
-Tools used:
-* Anaconda (with Python2)
-* Jupyterhub
+# Anaconda (with Python2)
 
-
-
-
+* https://www.continuum.io/downloads
 
 # Jupyterhub: 
 
