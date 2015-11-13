@@ -64,6 +64,16 @@ Please walk through the Examples located in our Jupyter notebooks:
 
     ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/git_checkout.png)
 
-![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/checkout_done.png)
+    You will see a new folder `supercomputing2015-tutorial`:
 
+    ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/checkout_done.png)
+
+
+3. Go back to the overview screen and enter the `supercomputing2015-tutorial` folder:
+
+    ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/tutorial_notebook_list.png)
+
+    The tutorial overview notebooks gives an overview and links to the individual notebooks:
+
+    ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/tutorial_overview.png)
 
