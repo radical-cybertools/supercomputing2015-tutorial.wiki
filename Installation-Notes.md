@@ -30,6 +30,10 @@ PAM issue:
 
     https://github.com/jupyter/jupyterhub/issues/323
 
+Configurations:
+
+    [Jupyterhub Config](./configs/jupyterhub_config.py)
+
 
 # SAGA-Hadoop
 
