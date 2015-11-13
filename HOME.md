@@ -52,17 +52,17 @@ Please walk through the Examples located in our Jupyter notebooks:
 
 1. Log in using your assigned tutorial user (it is the same user as your Linux/SSH user):
 
-![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/login.png)
+    ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/login.png)
 
-You will see an empty list folder in the browser:
+    You will see an empty list folder in the browser:
 
-![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/empty_notebook_list.png)
+    ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/empty_notebook_list.png)
 
 2. Checkout the Tutorials Github repository by creating an empty notebook (Python2). You can execute bash commands using the `!` before the command. Create a cell with:
 
-!git clone https://github.com/radical-cybertools/supercomputing2015-tutorial.git
+        !git clone https://github.com/radical-cybertools/supercomputing2015-tutorial.git
 
-![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/git_checkout.png)
+    ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/git_checkout.png)
 
 ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/checkout_done.png)
 
