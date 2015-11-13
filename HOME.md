@@ -16,7 +16,13 @@
 * YARN: <http://yarn-aws.radical-cybertools.org:8088>
 * HDFS: <http://hdfs-aws.radical-cybertools.org:50070>
 
-# Initial Setup
+This tutorial is based on a set of [iPython notebooks}(http://ipython.org/), which allows us to interactively create and execute code from the web browser. If you are not familiar with iPython notebooks, we recommend to take some time to familiarize yourself with iPython:
+
+* Documentation: http://ipython.readthedocs.org/en/stable/overview.html
+
+
+
+# Initial Setup and Checks
 
 1. Log into edge node with your tutorial user:
 
@@ -26,7 +32,7 @@
 
         ssh localhost /bin/date
 
-    If it fails, you need to create a keyless login:
+    This should work out of the box with the SSH key that has been automatically setup with your account. If it fails, you need to create a keyless login:
 
         ssh-keygen -t rsa
         cd .ssh
@@ -34,21 +40,15 @@
         chmod 700 ~/.ssh
         chmod 600 ~/.ssh/authorized_keys
 
-3. Create `~/notebooks` directory in home folder:
+3. Verify that there is a notebooks directory `~/notebooks` in your home folder!
 
-        mkdir ~/notebooks/
 
-4. Checkout tutorial source code:
-
-        cd ~/notebooks/
-        git clone https://github.com/radical-cybertools/supercomputing2015-tutorial.git
 
 # Exercises
 
 Please walk through the Examples located in our Jupyter notebooks:
 
 <http://sc15-aws.radical-cybertools.org>
-
 
 
 
