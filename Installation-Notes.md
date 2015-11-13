@@ -1,1 +1,40 @@
 This page is intended for Tutorial participants who would like to setup an own environment with Radical-Pilot, SAGA-Hadoop and the Hadoop/Spark tools.
+
+Tools used:
+* Anaconda (with Python2)
+* Jupyterhub
+
+
+
+
+
+# Jupyterhub: 
+
+Web page: <https://github.com/jupyter/jupyterhub>
+Installation:
+
+Install node: <https://nodejs.org/en/download/>
+
+    /opt/anaconda/bin/conda create --name python2 python=2
+    /opt/anaconda/bin/conda create --name python3 python=3
+
+    source /opt/anaconda/bin/activate python3
+    pip install jupyterhub
+    mkdir $HOME/jupyterhub
+    cd $HOME/jupyterhub
+    jupyterhub --generate_config
+
+
+    su root
+    cd /root/jupyterhub
+    source activate python3
+    nohup jupyterhub -f jupyterhub_config.py &
+    
+PAM issue:
+
+    https://github.com/jupyter/jupyterhub/issues/323
+
+
+# SAGA-Hadoop
+
+    pip install --upgrade saga-hadoop
