@@ -32,7 +32,7 @@ PAM issue:
 
 Configurations:
 
-    [Jupyterhub Config](./configs/jupyterhub_config.py)
+    (Jupyterhub Config)[./configs/jupyterhub_config.py]
 
 
 # SAGA-Hadoop
