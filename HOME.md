@@ -16,7 +16,7 @@
 * YARN: <http://yarn-aws.radical-cybertools.org:8088>
 * HDFS: <http://hdfs-aws.radical-cybertools.org:50070>
 
-This tutorial is based on a set of [iPython notebooks}(http://ipython.org/), which allows us to interactively create and execute code from the web browser. If you are not familiar with iPython notebooks, we recommend to take some time to familiarize yourself with iPython:
+This tutorial is based on a set of [iPython notebooks](http://ipython.org/), which allows us to interactively create and execute code from the web browser. If you are not familiar with iPython notebooks, we recommend to take some time to familiarize yourself with iPython:
 
 * Documentation: http://ipython.readthedocs.org/en/stable/overview.html
 
