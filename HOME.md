@@ -18,7 +18,7 @@
 
 # Initial Setup
 
-1. Log into edge node with tutorial user:
+1. Log into edge node with your tutorial user:
 
         ssh <user>@sc15-aws.radical-cybertools.org
 
@@ -26,7 +26,7 @@
 
         ssh localhost /bin/date
 
-    If you need to create a keyless login:
+    If it fails, you need to create a keyless login:
 
         ssh-keygen -t rsa
         cd .ssh
