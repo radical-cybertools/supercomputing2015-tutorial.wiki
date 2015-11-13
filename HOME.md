@@ -58,7 +58,7 @@ Please walk through the Examples located in our Jupyter notebooks:
 
     ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/empty_notebook_list.png)
 
-2. Checkout the Tutorials Github repository by creating an empty notebook (Python2). You can execute bash commands using the `!` before the command. Create a cell with:
+2. Checkout the Tutorials Github repository by creating an empty notebook (Python2). You can execute bash commands using the `!` before the command. Create a cell with the following content and execute it by pressing shift-enter:
 
         !git clone https://github.com/radical-cybertools/supercomputing2015-tutorial.git
 
