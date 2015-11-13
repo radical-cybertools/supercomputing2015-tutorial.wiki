@@ -51,4 +51,4 @@ Please walk through the Examples located in our Jupyter notebooks:
 <http://sc15-aws.radical-cybertools.org>
 
 
-![](./images/login.png)
+![Login](./images/login.png)
