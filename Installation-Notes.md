@@ -39,6 +39,32 @@ PAM issue:
 
 * Recommended to use Ambari-based automatic installation: <http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.3.2/index.html>
 
-# Spark>
+# Spark
 
 * Download binary version of Spark 1.5.1 and install next to HDP: <http://spark.apache.org>
+
+# Radial-Pilot
+
+The Hadoop integration is not part of the current Radical-Pilot 0.37 release and needs to be installed from source (Status 11/13/2015). To setup an Anaconda environment use the following steps:
+
+    conda create -y -p python2 python=2.7 
+    source activate python2
+
+Checkout Radical-Pilot and dependencies:
+
+    mkdir radical
+    cd radical
+    git clone https://github.com/radical-cybertools/radical.pilot.git 
+    git clone https://github.com/radical-cybertools/saga-python.git 
+    git clone https://github.com/radical-cybertools/radical.utils.git 
+
+    cd radical.pilot
+    git checkout feature/anaconda_setup
+    pip install . --upgrade
+
+    cd ../saga-python
+    pip install . --upgrade
+
+    cd ../radical-utils
+    pip install . --upgrade
+ 
