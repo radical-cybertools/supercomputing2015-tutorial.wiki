@@ -34,3 +34,11 @@ PAM issue:
 # SAGA-Hadoop
 
     pip install --upgrade saga-hadoop
+
+# Hadoop:
+
+* Recommended to use Ambari-based automatic installation: <http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.3.2/index.html>
+
+# Spark>
+
+* Download binary version of Spark 1.5.1 and install next to HDP: <http://spark.apache.org>
