@@ -20,30 +20,6 @@ This tutorial is based on a set of [iPython notebooks](http://ipython.org/), whi
 
 * Documentation: http://ipython.readthedocs.org/en/stable/overview.html
 
-
-
-# Initial Setup and Checks
-
-1. Log into edge node with your tutorial user:
-
-        ssh <user>@sc15-aws.radical-cybertools.org
-
-2. Test keyless login on Tutorial Edge Node:
-
-        ssh localhost /bin/date
-
-    This should work out of the box with the SSH key that has been automatically setup with your account. If it fails, you need to create a keyless login:
-
-        ssh-keygen -t rsa
-        cd .ssh
-        cat id_rsa.pub >> authorized_keys
-        chmod 700 ~/.ssh
-        chmod 600 ~/.ssh/authorized_keys
-
-3. Verify that there is a notebooks directory `~/notebooks` in your home folder!
-
-
-
 # Exercises
 
 Please walk through the Examples located in our Jupyter notebooks:
@@ -76,4 +52,26 @@ Please walk through the Examples located in our Jupyter notebooks:
     The tutorial overview notebooks gives an overview and links to the individual notebooks:
 
     ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/tutorial_overview.png)
+
+
+# Troubleshooting
+
+1. Log into edge node with your tutorial user:
+
+        ssh <user>@sc15-aws.radical-cybertools.org
+
+2. Test keyless login on Tutorial Edge Node:
+
+        ssh localhost /bin/date
+
+    This should work out of the box with the SSH key that has been automatically setup with your account. If it fails, you need to create a keyless login:
+
+        ssh-keygen -t rsa
+        cd .ssh
+        cat id_rsa.pub >> authorized_keys
+        chmod 700 ~/.ssh
+        chmod 600 ~/.ssh/authorized_keys
+
+3. Verify that there is a notebooks directory `~/notebooks` in your home folder!
+
 
