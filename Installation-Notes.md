@@ -4,9 +4,9 @@ This page is intended for Tutorial participants who would like to setup an own e
 
 * https://www.continuum.io/downloads
 
-    $ conda update conda
-    $ conda install jupyter
-    $ conda install ipython
+        $ conda update conda
+        $ conda install jupyter
+        $ conda install ipython
 
 # SAGA-Hadoop
 
