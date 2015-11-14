@@ -4,34 +4,9 @@ This page is intended for Tutorial participants who would like to setup an own e
 
 * https://www.continuum.io/downloads
 
-# Jupyterhub: 
-
-Web page: <https://github.com/jupyter/jupyterhub>
-Installation:
-
-Install node: <https://nodejs.org/en/download/>
-
-    /opt/anaconda/bin/conda create --name python2 python=2
-    /opt/anaconda/bin/conda create --name python3 python=3
-
-    source /opt/anaconda/bin/activate python3
-    pip install jupyterhub
-    mkdir $HOME/jupyterhub
-    cd $HOME/jupyterhub
-    jupyterhub --generate_config
-
-
-    su root
-    cd /root/jupyterhub
-    source activate python3
-    nohup jupyterhub -f jupyterhub_config.py &
-    
-PAM issue:
-
-    https://github.com/jupyter/jupyterhub/issues/323
-
-Configurations: [Jupyterhub Config](./configs/jupyterhub_config.py)
-
+    $ conda update conda
+    $ conda install jupyter
+    $ conda install ipython
 
 # SAGA-Hadoop
 
@@ -40,6 +15,11 @@ Configurations: [Jupyterhub Config](./configs/jupyterhub_config.py)
 # Hadoop:
 
 * Recommended to use Ambari-based automatic installation: <http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.3.2/index.html>
+* Local:
+     
+    $ brew install hadoop
+    $
+
 
 # Spark
 
@@ -74,3 +54,35 @@ Checkout Radical-Pilot and dependencies:
 Radical-Pilot Tutorial Package:
 
     pip install --upgrade radical.pilot.sc15
+
+
+# Optional for Multiuser: Jupyterhub: 
+
+Web page: <https://github.com/jupyter/jupyterhub>
+Installation:
+
+Install node: <https://nodejs.org/en/download/>
+
+    /opt/anaconda/bin/conda create --name python2 python=2
+    /opt/anaconda/bin/conda create --name python3 python=3
+
+    source /opt/anaconda/bin/activate python3
+    pip install jupyterhub
+    mkdir $HOME/jupyterhub
+    cd $HOME/jupyterhub
+    jupyterhub --generate_config
+
+
+    su root
+    cd /root/jupyterhub
+    source activate python3
+    nohup jupyterhub -f jupyterhub_config.py &
+    
+PAM issue:
+
+    https://github.com/jupyter/jupyterhub/issues/323
+
+Configurations: [Jupyterhub Config](./configs/jupyterhub_config.py)
+
+
+
