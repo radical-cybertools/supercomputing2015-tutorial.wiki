@@ -26,8 +26,8 @@ This page is intended for Tutorial participants who would like to setup an own e
 * Download binary version of Spark 1.5.1 and install next to HDP: <http://spark.apache.org>
 * Local:
        
-       $ brew install apache-spark 
-       $ /usr/local/Cellar/apache-spark/1.5.2/libexec/sbin/start-all.sh
+        $ brew install apache-spark 
+        $ /usr/local/Cellar/apache-spark/1.5.2/libexec/sbin/start-all.sh
 
 # Radial-Pilot
 
