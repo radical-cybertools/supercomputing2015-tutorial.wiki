@@ -17,8 +17,8 @@ This page is intended for Tutorial participants who would like to setup an own e
 * Recommended to use Ambari-based automatic installation: <http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.3.2/index.html>
 * Local:
      
-        $ brew install hadoop
-        $ /usr/local/Cellar/hadoop/2.7.1/sbin/start-yarn.sh
+         $ brew install hadoop
+         $ /usr/local/Cellar/hadoop/2.7.1/sbin/start-yarn.sh
 
 
 # Spark
