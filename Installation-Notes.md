@@ -18,9 +18,8 @@ This page is intended for Tutorial participants who would like to setup an own e
 * Local:
      
          $ brew install hadoop
-         $ /usr/local/Cellar/hadoop/2.7.1/sbin/start-dfs.sh 
-         $ /usr/local/Cellar/hadoop/2.7.1/sbin/start-yarn.sh
-
+         $ /usr/local/Cellar/hadoop/2.7.1/bin/hadoop namenode -format
+         $ /usr/local/Cellar/hadoop/2.7.1/sbin/start-all.sh
 
 # Spark
 
