@@ -10,11 +10,16 @@
 
 # Infrastructure
 
-* Edge Node: `ssh <user>@sc15-aws.radical-cybertools.org`
-* Juypterhub: <http://sc15-aws.radical-cybertools.org>
+* Edge Node: `ssh <user>@sc15.radical-cybertools.org`
+* Juypterhub: <http://sc15.radical-cybertools.org>
 * Ambari: <http://ambari-aws.radical-cybertools.org:8080>
 * YARN: <http://yarn-aws.radical-cybertools.org:8088>
 * HDFS: <http://hdfs-aws.radical-cybertools.org:50070>
+
+Backup:
+* Edge Node: `ssh <user>@sc15-aws.radical-cybertools.org`
+* Juypterhub: <http://sc15-aws.radical-cybertools.org>
+
 
 This tutorial is based on a set of [iPython notebooks](http://ipython.org/), which allows us to interactively create and execute code from the web browser. If you are not familiar with iPython notebooks, we recommend to take some time to familiarize yourself with iPython:
 
@@ -53,6 +58,8 @@ Please walk through the Examples located in our Jupyter notebooks:
 
     ![Login](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/tutorial_overview.png)
 
+
+Please go to the [Jupyterhub](http://sc15.radical-cybertools.org) login page and execute step 1-3.
 
 # Troubleshooting
 
