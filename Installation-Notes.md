@@ -17,13 +17,15 @@ This page is intended for Tutorial participants who would like to setup an own e
 * Recommended to use Ambari-based automatic installation: <http://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.3.2/index.html>
 * Local:
      
-    $ brew install hadoop
-    $
+   $ brew install hadoop
+   $ /usr/local/Cellar/hadoop/2.7.1/sbin/start-yarn.sh
 
 
 # Spark
 
 * Download binary version of Spark 1.5.1 and install next to HDP: <http://spark.apache.org>
+
+    $/usr/local/Cellar/apache-spark/1.5.2/libexec/sbin/start-all.sh
 
 # Radial-Pilot
 
