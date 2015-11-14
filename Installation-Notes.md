@@ -70,3 +70,7 @@ Checkout Radical-Pilot and dependencies:
     cd ../radical-utils
     pip install . --upgrade
  
+
+Radical-Pilot Tutorial Package:
+
+    pip install --upgrade radical.pilot.sc15
