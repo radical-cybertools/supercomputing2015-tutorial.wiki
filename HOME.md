@@ -56,7 +56,7 @@ Please walk through the Examples located in our Jupyter notebooks:
 
 # Troubleshooting
 
-1. Log into edge node with your tutorial user:
+1. Log into edge node (also referred to as master node) with your tutorial user:
 
         ssh <user>@sc15-aws.radical-cybertools.org
 
