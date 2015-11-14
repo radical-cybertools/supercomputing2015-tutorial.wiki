@@ -31,7 +31,7 @@ This page is intended for Tutorial participants who would like to setup an own e
 
 # Radial-Pilot
 
-The Hadoop integration is not part of the current Radical-Pilot 0.37 release and needs to be installed from source (Status 11/13/2015). To setup an Anaconda environment use the following steps:
+The Hadoop integration is not part of the current Radical-Pilot 0.37 release and needs to be installed from dedicated package (Status 11/13/2015). To setup an Anaconda environment use the following steps:
 
     conda create -y -p python2 python=2.7 
     source activate python2
