@@ -1,6 +1,6 @@
 # Supercomputing Tutorial Wiki
 
-* [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2cUxEbXMxZjZ0eWM/view?usp=sharing)
+* [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2YTh2RVNaQ19zWjg/view?usp=sharing)
 
 # Links to Tool Documentations
 
