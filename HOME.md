@@ -1,6 +1,6 @@
 # Supercomputing Tutorial Wiki
 
-* [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2YTh2RVNaQ19zWjg/view?usp=sharing)
+* [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2dkItQzRBQUoyc1E/view?usp=sharing)
 
 # Links to Tool Documentations
 
@@ -80,5 +80,4 @@ Please go to the [Jupyterhub](http://sc15.radical-cybertools.org) login page and
         chmod 600 ~/.ssh/authorized_keys
 
 3. Verify that there is a notebooks directory `~/notebooks` in your home folder!
-
 
