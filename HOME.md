@@ -8,7 +8,7 @@ Thank you for the great tutorial. We had a total of 63 participants! 31 particip
 
 # Material
 
-* [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2dkItQzRBQUoyc1E/view?usp=sharing)
+* [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2dkItQzRBQUoyc1E/view)
 * [Notebooks] (http://nbviewer.ipython.org/github/radical-cybertools/supercomputing2015-tutorial/tree/master/)
 
 # Links to Tool Documentations
