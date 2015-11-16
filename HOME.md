@@ -25,7 +25,7 @@ This tutorial is based on a set of [iPython notebooks](http://ipython.org/), whi
 
 The archived notebooks can be viewed with [NBViewer] (http://nbviewer.ipython.org/github/radical-cybertools/supercomputing2015-tutorial/tree/master/).
 
-# Exercises
+# Exercises (Environment Not Active After Tutorial)
 
 Please walk through the Examples located in our Jupyter notebooks:
 
