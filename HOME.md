@@ -1,6 +1,7 @@
 # Supercomputing Tutorial Wiki
 
 * [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2dkItQzRBQUoyc1E/view?usp=sharing)
+* [Notebooks] (http://nbviewer.ipython.org/github/radical-cybertools/supercomputing2015-tutorial/tree/master/)
 
 # Links to Tool Documentations
 
@@ -10,20 +11,11 @@
 
 # Infrastructure
 
-* Edge Node: `ssh <user>@sc15.radical-cybertools.org`
-* Juypterhub: <http://sc15.radical-cybertools.org>
-* Ambari: <http://ambari-aws.radical-cybertools.org:8080>
-* YARN: <http://yarn-aws.radical-cybertools.org:8088>
-* HDFS: <http://hdfs-aws.radical-cybertools.org:50070>
-
-Backup:
-* Edge Node: `ssh <user>@sc15-aws.radical-cybertools.org`
-* Juypterhub: <http://sc15-aws.radical-cybertools.org>
-
-
 This tutorial is based on a set of [iPython notebooks](http://ipython.org/), which allows us to interactively create and execute code from the web browser. If you are not familiar with iPython notebooks, we recommend to take some time to familiarize yourself with iPython:
 
 * Documentation: http://ipython.readthedocs.org/en/stable/overview.html
+
+The archived notebooks can be viewed with [NBViewer] (http://nbviewer.ipython.org/github/radical-cybertools/supercomputing2015-tutorial/tree/master/).
 
 # Exercises
 
