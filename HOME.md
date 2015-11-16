@@ -4,7 +4,6 @@ Thank you for the great tutorial. We had a total of 63 participants! 31 particip
 
 ![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/hall_sign.jpg)
 ![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/IMG_2157.JPG)
-![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/IMG_2167.JPG)
 ![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/IMG_2169.JPG)
 
 # Material
