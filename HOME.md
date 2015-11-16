@@ -1,4 +1,5 @@
-# Supercomputing Tutorial Wiki
+# Data-Intensive Applications on HPC Using Hadoop, Spark and RADICAL-Cybertools
+## Supercomputing 2015 Tutorial
 
 * [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2dkItQzRBQUoyc1E/view?usp=sharing)
 * [Notebooks] (http://nbviewer.ipython.org/github/radical-cybertools/supercomputing2015-tutorial/tree/master/)
