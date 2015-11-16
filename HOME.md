@@ -1,5 +1,13 @@
-# Data-Intensive Applications on HPC Using Hadoop, Spark and RADICAL-Cybertools
-## Supercomputing 2015 Tutorial
+# Data-Intensive Applications on HPC Using Hadoop, Spark and RADICAL-Cybertools (Supercomputing 2015 Tutorial)
+
+Thank you for the great tutorial. We had a total of 63 participants! 31 participants successfully participated in the exercises running Hadoop, Spark and Radical Pilot.
+
+![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/hall_sign.jpg)
+![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/IMG_2157.JPG)
+![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/IMG_2167.JPG)
+![](https://github.com/radical-cybertools/supercomputing2015-tutorial/wiki/images/IMG_2169.JPG)
+
+# Material
 
 * [Slides](https://drive.google.com/file/d/0B9nxKNHtLPy2dkItQzRBQUoyc1E/view?usp=sharing)
 * [Notebooks] (http://nbviewer.ipython.org/github/radical-cybertools/supercomputing2015-tutorial/tree/master/)
