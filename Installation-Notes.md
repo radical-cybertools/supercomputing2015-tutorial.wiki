@@ -62,6 +62,11 @@ Install node: <https://nodejs.org/en/download/>
     cd /root/jupyterhub
     source activate python3
     nohup jupyterhub -f jupyterhub_config.py &
+
+Install Python2 kernel:
+
+    source /opt/anaconda/bin/activate root
+    /opt/anaconda/bin/python -m IPython kernelspec install-self
     
 PAM issue:
 
